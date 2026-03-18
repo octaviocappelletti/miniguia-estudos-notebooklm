@@ -1,8 +1,11 @@
 # miniguia-estudos-notebooklm
 Repositório para testes e estudos com o NotebookLM
 
+Contexto e Objetivos:
 
+Garantia de Qualidade de Software (QA) e o Teste de Software, abordando desde os fundamentos históricos e metodológicos até as tendências tecnológicas e mudanças estruturais previstas para o mercado em 2026. Estudar esses conteúdos a fundo permite compreender a transição do modelo de teste reativo para uma engenharia de qualidade proativa e estratégica.
 
+Curadoria de Fontes:
 
 7 Trends Reshaping Software Testing in 2026.
 
@@ -30,6 +33,7 @@ The top 5 software testing trends for 2026
 
 State of Testing™ Report 2025
 
+Miniguia de Estudo (Entrega Final):
 
 1. Resumos Estruturados do Assunto
    
