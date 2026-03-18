@@ -22,6 +22,7 @@ As ferramentas de 2026 variam de padrões consolidados como Selenium e Appium a 
 
 
 2. Glossário de Principais Conceitos
+
 3A (Arrange, Act, Assert): Padrão clássico de estruturação de testes que consiste em Arranjar (preparar objetos), Agir (estimular o sistema) e Afirmar (verificar resultados).
 Acessibilidade Digital: Prática de garantir que pessoas com deficiência ou neurodiversidade possam perceber, operar e compreender interfaces web, seguindo diretrizes como o WCAG 2.2.
 Agentes de Teste Autônomos (AI Agents): Ferramentas que utilizam IA para realizar tarefas repetitivas, como analisar logs de falhas e sugerir melhorias na cobertura, atuando como parceiros dos testadores humanos.
