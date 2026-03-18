@@ -4,7 +4,19 @@ Repositório para testes e estudos com o NotebookLM
 
 
 
-
+7 Trends Reshaping Software Testing in 2026.
+As Melhores Ferramentas de Teste de 2026.
+Cartilha de acessibilidade digital para portais e páginas web: acessibilidade é prioridade!
+How Quality Engineering Is Changing The Software Testing Role
+Implementação e Automação de Testes de Desempenho
+QA Best Practices to Improve Software Testing
+Shift Left vs Shift Right Testing: When to Use Which in 2026
+TDD Desenvolvimento Guiado por Testes
+Teste de mutação 👽: O que é e como fica a cobertura de código?
+Testes em Software Livre
+12 boas práticas de automação de testes que você e sua empresa precisam conhecer
+The top 5 software testing trends for 2026
+State of Testing™ Report 2025
 
 
 1. Resumos Estruturados do Assunto
